@@ -1,5 +1,3 @@
-# asciinema server install guide
-
 The only officially supported installation procedure of asciinema web app
 is [Docker](https://www.docker.com/) based. You must have SSH access to a
 64-bit Linux server with Docker support.
