@@ -6,7 +6,9 @@ You can configure it to act as GMail relay, Amazon SES relay or generic SMTP
 relay. For example, to send emails through GMail set `GMAIL_USER` and `GMAIL_PASSWORD`
 (most likely
 [App Password](https://support.google.com/accounts/answer/185833?hl=en))
-env vars. See
+env vars.
+
+See
 [namshi/docker-smtp README](https://github.com/namshi/docker-smtp/blob/master/README.md)
 for details.
 
