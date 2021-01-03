@@ -53,6 +53,21 @@ config :asciinema, Asciinema.Emails.Mailer,
   retries: 1
 ```
 
+### Office 365
+
+```elixir
+config :asciinema, Asciinema.Emails.Mailer,
+  server: "smtp.partner.outlook.cn",
+  port: 587,
+  username: "a@b.com",
+  password: "...",
+  ssl: false,
+  tls: :always,
+  auth: :always,
+  allowed_tls_versions: [:"tlsv1.2"],
+  retries: 2
+```
+
 ## 2. Bind mount the custom config file for the `phoenix` container
 
 ```yaml
