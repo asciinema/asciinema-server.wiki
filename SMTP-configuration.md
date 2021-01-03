@@ -14,6 +14,8 @@ If you prefer using your existing SMTP server/relay follow the steps below.
 
 ## 1. Create `custom.exs` file with SMTP config block
 
+For all possible settings refer to [bamboo_smtp](https://github.com/fewlinesco/bamboo_smtp) project. Following are examples of the common configurations.
+
 ### Server/relay without authentication
 
 ```elixir
@@ -31,6 +33,23 @@ import Config
 config :asciinema, Asciinema.Emails.Mailer,
   server: "smtp.example.org",
   port: 2525
+```
+
+### Mailgun
+
+```elixir
+import Config
+
+config :asciinema, Asciinema.Emails.Mailer,
+  adapter: Bamboo.SMTPAdapter,
+  server: "smtp.mailgun.org",
+  port: 587,
+  username: "postmaster@mg.example.org",  # <- update this
+  password: "...",                        # <- update this
+  ssl: false,
+  tls: :if_available,
+  allowed_tls_versions: [:tlsv1, :"tlsv1.1", :"tlsv1.2"],
+  retries: 1
 ```
 
 ## 2. Bind mount the custom config file for the `phoenix` container
