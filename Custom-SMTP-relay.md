@@ -23,4 +23,11 @@ config :asciinema, Asciinema.Emails.Mailer,
 
 2. Add the following volume bind mount for the `phoenix` container:
 
-/path/to/custom.exs:/opt/app/etc/custom.exs
+```yaml
+services:
+  phoenix:
+    ...
+    volumes:
+      - ...
+      - /path/to/custom.exs:/opt/app/etc/custom.exs
+```
