@@ -68,6 +68,8 @@ config :asciinema, Asciinema.Emails.Mailer,
   retries: 2
 ```
 
+Thx @colinleefish for the snippet!
+
 ## 2. Bind mount the custom config file for the `phoenix` container
 
 ```yaml
