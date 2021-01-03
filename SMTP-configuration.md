@@ -12,7 +12,7 @@ for details.
 
 If you prefer using your existing SMTP server/relay follow the steps below.
 
-## Create `custom.exs` file with SMTP config block
+## 1. Create `custom.exs` file with SMTP config block
 
 ### Server/relay without authentication
 
@@ -33,7 +33,7 @@ config :asciinema, Asciinema.Emails.Mailer,
   port: 2525
 ```
 
-## Bind mount the custom config file for the `phoenix` container
+## 2. Bind mount the custom config file for the `phoenix` container
 
 ```yaml
 services:
