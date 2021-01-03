@@ -12,7 +12,7 @@ for details.
 
 If you prefer using your existing SMTP server/relay follow the steps below.
 
-## Create `custom.exs` file with SMTP config overrides
+## Create `custom.exs` file with SMTP config block
 
 ### Server/relay without authentication
 
