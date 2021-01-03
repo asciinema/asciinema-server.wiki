@@ -1,12 +1,12 @@
 By default the provided docker-compose.yml file uses [namshi/smtp](https://github.com/namshi/docker-smtp) container,
-which by default runs in "SMTP Server" mode. Set `MAILNAME` to the outgoing mail hostname.
+which by default runs in "SMTP Server" mode. Set `MAILNAME` env var to the outgoing mail hostname.
 For example, use the same hostname as in `URL_HOST`.
 
 You can configure it to act as GMail relay, Amazon SES relay or generic SMTP
-relay. For example, to send emails through GMail add `GMAIL_USER` and `GMAIL_PASSWORD`
+relay. For example, to send emails through GMail set `GMAIL_USER` and `GMAIL_PASSWORD`
 (most likely
 [App Password](https://support.google.com/accounts/answer/185833?hl=en))
-variables to the config file. See
+env vars. See
 [namshi/docker-smtp README](https://github.com/namshi/docker-smtp/blob/master/README.md)
 for details.
 
