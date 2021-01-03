@@ -43,7 +43,6 @@ config :asciinema, Asciinema.Emails.Mailer,
 import Config
 
 config :asciinema, Asciinema.Emails.Mailer,
-  adapter: Bamboo.SMTPAdapter,
   server: "smtp.mailgun.org",
   port: 587,
   username: "postmaster@mg.example.org",  # <- update this
