@@ -1,4 +1,4 @@
-By default the provided docker-compose.yml file uses [namshi/smtp](https://github.com/namshi/docker-smtp) container,
+The provided docker-compose.yml file uses [namshi/smtp](https://github.com/namshi/docker-smtp) container,
 which by default runs in "SMTP Server" mode. Set `MAILNAME` env var to the outgoing mail hostname.
 For example, use the same hostname as in `URL_HOST`.
 
