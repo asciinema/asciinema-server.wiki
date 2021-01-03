@@ -3,7 +3,7 @@ is [Docker](https://www.docker.com/) based. You must have SSH access to a
 64-bit Linux server with Docker support.
 
 If you really, really want to install everything manually then look
-at [Dockerfile](https://github.com/asciinema/asciinema-server/blob/develop/docker-compose.yml) and [docker-compose.yml](https://github.com/asciinema/asciinema-server/blob/develop/docker-compose.yml)
+at [Dockerfile](https://github.com/asciinema/asciinema-server/blob/develop/Dockerfile) and [docker-compose.yml](https://github.com/asciinema/asciinema-server/blob/develop/docker-compose.yml)
 to see what's required by the app.
 
 ## Hmm, why Docker?
