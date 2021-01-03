@@ -3,7 +3,7 @@ is [Docker](https://www.docker.com/) based. You must have SSH access to a
 64-bit Linux server with Docker support.
 
 If you really, really want to install everything manually then look
-at [Dockerfile](https://github.com/asciinema/asciinema-server/blob/develop/Dockerfile) and [docker-compose.yml](https://github.com/asciinema/asciinema-server/blob/develop/docker-compose.yml)
+at [Dockerfile](https://github.com/asciinema/asciinema-server/blob/master/Dockerfile) and [docker-compose.yml](https://github.com/asciinema/asciinema-server/blob/master/docker-compose.yml)
 to see what's required by the app.
 
 ## Hmm, why Docker?
@@ -34,7 +34,7 @@ asciinema web app requires the following services:
 - [Redis 2.6+](http://redis.io/download)
 - SMTP server
 
-If you go with the provided [docker-compose.yml](https://github.com/asciinema/asciinema-server/blob/develop/docker-compose.yml) file you
+If you go with the provided [docker-compose.yml](https://github.com/asciinema/asciinema-server/blob/master/docker-compose.yml) file you
 don't need to worry about these - they're included and already configured to
 work with this app.
 
@@ -65,7 +65,7 @@ from master branch and make upgrading safer:
 ### Edit config file
 
 You need to create `.env.production` config file. The easiest is to use
-provided [.env.production.sample](../.env.production.sample) as a template:
+provided [.env.production.sample](https://github.com/asciinema/asciinema-server/blob/master/.env.production.sample) as a template:
 
     cp .env.production.sample .env.production
     nano .env.production
