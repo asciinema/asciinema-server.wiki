@@ -6,17 +6,8 @@ If you really, really want to install everything manually then look
 at [Dockerfile](https://github.com/asciinema/asciinema-server/blob/master/Dockerfile) and [docker-compose.yml](https://github.com/asciinema/asciinema-server/blob/master/docker-compose.yml)
 to see what's required by the app.
 
-## Hmm, why Docker?
-
-Hosting non-trivial web applications is complicated. Setting this one up
-requires installation of fair number of system packages and build tools,
-configuring monitoring of several processes, as well as configuring Nginx. Also,
-you need PostgreSQL, Redis, and SMTP server.
-
-With Docker, you get the battle tested configuration (similar to what's running
-on asciinema.org), in a stable container, along with all required services
-preconfigured.
-
+However, with the official container image you get the battle tested configuration (similar to what's running
+on asciinema.org), in a stable container, along with all required services preconfigured.
 It also makes upgrading to new versions much easier.
 
 ## Hardware Requirements
