@@ -22,7 +22,6 @@ It also makes upgrading to new versions much easier.
 asciinema web app requires the following services:
 
 - [Postgres 9.5+](http://www.postgresql.org/download/)
-- [Redis 2.6+](http://redis.io/download)
 - SMTP server
 
 If you go with the provided [docker-compose.yml](https://github.com/asciinema/asciinema-server/blob/master/docker-compose.yml) file you
@@ -63,7 +62,7 @@ provided [.env.production.sample](https://github.com/asciinema/asciinema-server/
 
 There are several variables which have to be set, like `URL_HOST` and
 `SECRET_KEY_BASE`. The rest is optional, and most likely used when you want to
-use your own SMTP, PostgreSQL or Redis server.
+use your own SMTP or PostgreSQL server.
 
 #### Basic settings
 
@@ -117,9 +116,9 @@ for all SMTP configuration options.
 
 #### Database settings
 
-`DATABASE_URL` and `REDIS_URL` point to linked `postgres` and `redis` containers
-by default. You can set these so they point to your existing services. Look at
-"Service Requirements" above for minimum versions supported.
+`DATABASE_URL` points to the linked `postgres` container
+by default. You can set it so it points to your existing PostgreSQL server.
+Look at "Service Requirements" above for minimum supported version.
 
 ### Specify volume mappings
 
