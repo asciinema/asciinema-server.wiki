@@ -120,6 +120,20 @@ for all SMTP configuration options.
 by default. You can set it so it points to your existing PostgreSQL server.
 Look at "Service Requirements" above for minimum supported version.
 
+#### Other application settings
+
+There are several other options you can tweak by uncommenting the environment
+variables in your `.env.production` file.
+
+For example, public sign-ups are enabled by default. To disabled them set:
+
+```bash
+SIGN_UP_DISABLED=true
+```
+
+See [.env.production.sample](https://github.com/asciinema/asciinema-server/blob/master/.env.production.sample)
+for a full list of available config options.
+
 ### Specify volume mappings
 
 The container has two volumes, for user uploads and for application logs. The
