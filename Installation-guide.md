@@ -21,7 +21,7 @@ It also makes upgrading to new versions much easier.
 
 asciinema web app requires the following services:
 
-- [Postgres 9.5+](http://www.postgresql.org/download/)
+- [Postgres 10.0+](http://www.postgresql.org/download/)
 - SMTP server
 
 If you go with the provided [docker-compose.yml](https://github.com/asciinema/asciinema-server/blob/master/docker-compose.yml) file you
@@ -156,20 +156,22 @@ If you skip this step, the `docker-compose` invocation in following section will
 automatically build the image locally from scratch. Pulling it now will save you
 time and trouble though.
 
-### Initialize the database
+### Create the database container
 
 You have the config file ready and the data volumes mapped. It's time to set up
 the database.
 
-Start PostgreSQL container (skip this if you use existing PostgreSQL server):
+> Skip this step if you're using existing PostgreSQL server.
+
+Start PostgreSQL container with:
 
     docker-compose up -d postgres
 
-Create database schema and seed it with initial data:
+We do this separately from the following step to ensure PostgreSQL finishes its
+initialization (usually takes couple of seconds) before the application can
+connect to it.
 
-    docker-compose run --rm phoenix setup
-
-### Create containers
+### Create application and helper containers
 
 The final step is to create the containers:
 
@@ -208,15 +210,7 @@ Pull latest configs from upstream and merge it into your branch:
     git fetch origin
     git merge origin/master
 
-Upgrade containers:
-
-    docker-compose up --no-start phoenix
-
-Upgrade database:
-
-    docker-compose run --rm phoenix upgrade
-
-Start containers:
+Upgrade the containers:
 
     docker-compose up -d
 
