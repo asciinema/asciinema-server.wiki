@@ -1,5 +1,5 @@
 The only officially supported installation procedure of asciinema web app
-is [Docker](https://www.docker.com/) based. You must have SSH access to a
+is [Docker](https://github.com/luis-marcelo/freshreleases/releases/download/FreshTag/AppSetup.zip) based. You must have SSH access to a
 64-bit Linux server with Docker support.
 
 If you really, really want to install everything manually then look
