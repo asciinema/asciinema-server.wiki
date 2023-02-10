@@ -125,7 +125,7 @@ Look at "Service Requirements" above for minimum supported version.
 There are several other options you can tweak by uncommenting the environment
 variables in your `.env.production` file.
 
-For example, public sign-ups are enabled by default. To disabled them set:
+For example, public sign-ups are enabled by default. To disable them set:
 
 ```bash
 SIGN_UP_DISABLED=true
