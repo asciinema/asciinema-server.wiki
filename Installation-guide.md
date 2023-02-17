@@ -21,7 +21,7 @@ It also makes upgrading to new versions much easier.
 
 asciinema web app requires the following services:
 
-- [Postgres 10.0+](http://www.postgresql.org/download/)
+- [Postgres 12.0+](http://www.postgresql.org/download/)
 - SMTP server
 
 If you go with the provided [docker-compose.yml](https://github.com/asciinema/asciinema-server/blob/master/docker-compose.yml) file you
@@ -137,12 +137,12 @@ for a full list of available config options.
 ### Specify volume mappings
 
 The container has two volumes, for user uploads and for application logs. The
-default `docker-compose.yml` maps them to the repository's `uploads` and `log`
+default `docker-compose.yml` maps them to the repository's `uploads` and `cache`
 directories, you may wish to put them somewhere else.
 
-Likewise, the PostgreSQL and Redis images have data volumes that you may wish to
-map somewhere where you know how to find them and back them up. By default
-they're mapped inside repository's `volumes` directory.
+Likewise, the PostgreSQL container has data volume that you may wish to
+map somewhere where you know how to find it and back it up. By default
+it's mapped inside repository's `volumes` directory.
 
 ### Pull latest Docker image
 
