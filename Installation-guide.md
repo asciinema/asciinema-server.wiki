@@ -146,11 +146,11 @@ it's mapped inside repository's `volumes` directory.
 
 ### Pull latest Docker image
 
-There's official stable [asciinema-server Docker
-image](https://hub.docker.com/r/asciinema/asciinema-server) which is regularly
-updated. Let's pull it now:
+There's official stable [asciinema-server container
+image](https://github.com/asciinema/asciinema-server/pkgs/container/asciinema-server)
+which is regularly updated. Let's pull it now:
 
-    docker pull asciinema/asciinema-server:latest
+    docker pull ghcr.io/asciinema/asciinema-server:latest
 
 If you skip this step, the `docker-compose` invocation in following section will
 automatically build the image locally from scratch. Pulling it now will save you
@@ -203,7 +203,7 @@ Alternatively, you can set `ASCIINEMA_API_URL` environment variable:
 
 Pull latest Docker image:
 
-    docker pull asciinema/asciinema-server
+    docker pull ghcr.io/asciinema/asciinema-server:latest
 
 Pull latest configs from upstream and merge it into your branch:
 
@@ -280,7 +280,7 @@ Now, stop `phoenix` container:
 
 Rebuild the image:
 
-    docker build -t asciinema/asciinema-server .
+    docker build -t ghcr.io/asciinema/asciinema-server .
 
 Start new `phoenix` container:
 
