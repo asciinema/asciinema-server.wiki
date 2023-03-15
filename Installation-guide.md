@@ -3,7 +3,7 @@ is [Docker](https://www.docker.com/) based. You must have SSH access to a
 64-bit Linux server with Docker support.
 
 If you really, really want to install everything manually then look
-at [Dockerfile](https://github.com/asciinema/asciinema-server/blob/master/Dockerfile) and [docker-compose.yml](https://github.com/asciinema/asciinema-server/blob/master/docker-compose.yml)
+at [Dockerfile](https://github.com/asciinema/asciinema-server/blob/main/Dockerfile) and [docker-compose.yml](https://github.com/asciinema/asciinema-server/blob/main/docker-compose.yml)
 to see what's required by the app.
 
 However, with the official container image you get the battle tested configuration (similar to what's running
@@ -24,7 +24,7 @@ asciinema web app requires the following services:
 - [Postgres 12.0+](http://www.postgresql.org/download/)
 - SMTP server
 
-If you go with the provided [docker-compose.yml](https://github.com/asciinema/asciinema-server/blob/master/docker-compose.yml) file you
+If you go with the provided [docker-compose.yml](https://github.com/asciinema/asciinema-server/blob/main/docker-compose.yml) file you
 don't need to worry about these - they're included and already configured to
 work with this app.
 
@@ -45,17 +45,17 @@ docker-compose configuration.
 
     git clone --recursive https://github.com/asciinema/asciinema-server.git
     cd asciinema-server
-    git checkout master
+    git checkout main
 
 It's recommended to create a new branch, to keep any customizations separate
-from master branch and make upgrading safer:
+from main branch and make upgrading safer:
 
-    git checkout -b my-company master
+    git checkout -b my-company main
 
 ### Edit config file
 
 You need to create `.env.production` config file. The easiest is to use
-provided [.env.production.sample](https://github.com/asciinema/asciinema-server/blob/master/.env.production.sample) as a template:
+provided [.env.production.sample](https://github.com/asciinema/asciinema-server/blob/main/.env.production.sample) as a template:
 
     cp .env.production.sample .env.production
     nano .env.production
@@ -131,7 +131,7 @@ For example, public sign-ups are enabled by default. To disable them set:
 SIGN_UP_DISABLED=true
 ```
 
-See [.env.production.sample](https://github.com/asciinema/asciinema-server/blob/master/.env.production.sample)
+See [.env.production.sample](https://github.com/asciinema/asciinema-server/blob/main/.env.production.sample)
 for a full list of available config options.
 
 ### Specify volume mappings
@@ -208,7 +208,7 @@ Pull latest Docker image:
 Pull latest configs from upstream and merge it into your branch:
 
     git fetch origin
-    git merge origin/master
+    git merge origin/main
 
 Upgrade the containers:
 
