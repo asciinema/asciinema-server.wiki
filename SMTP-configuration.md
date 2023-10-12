@@ -53,6 +53,17 @@ config :asciinema, Asciinema.Emails.Mailer,
   retries: 1
 ```
 
+### AWS SES
+
+```elixir
+import Config
+
+config :asciinema, Asciinema.Emails.Mailer,
+  adapter: Bamboo.SesAdapter,
+  retries: 1
+  ex_aws: [region: "eu-west-1"]  # option if AWS_REGION env var is set
+```
+
 ### Office 365
 
 ```elixir
